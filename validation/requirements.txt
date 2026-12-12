@@ -1,0 +1,17 @@
+# CUDA torch: uv pip install torch --index-url https://download.pytorch.org/whl/cu128
+torch==2.11.0
+transformers==4.57.3
+accelerate
+onnx==1.23.2
+onnx_ir
+onnxscript
+onnxruntime-genai-cuda==0.20.0
+numpy
+scipy
+soundfile
+phonemizer
+# NeuCodec encoder verification (conversion-scripts/neucodec/export_encoder_onnx.py).
+# torchaudio comes from the cu128 index. Newer torchao breaks `import neucodec` through torchtune.
+neucodec
+torchaudio==2.11.0
+torchao==0.17.0

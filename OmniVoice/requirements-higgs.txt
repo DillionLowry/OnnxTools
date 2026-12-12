@@ -1,0 +1,9 @@
+# export_higgs_audio_tokenizer.py needs transformers 5 (HiggsAudioV2TokenizerModel).
+# Tested with torch 2.15 (CPU), transformers 5.23.0, onnx 1.20.1, onnxruntime 1.24.1.
+torch
+torchaudio
+transformers>=5.23
+onnx
+onnxruntime
+numpy
+soundfile
